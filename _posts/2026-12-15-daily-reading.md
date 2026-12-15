@@ -1,0 +1,41 @@
+---
+layout: default
+title: "Daily reading — 2026-12-15"
+date: 2026-12-15 08:32:41 +0530
+---
+
+- [DeepSeek’s December update](https://api-docs.deepseek.com/zh-cn/updates/) says Flash-1214 reduces tool-waiting time through parallel calls and improves computer-use tasks while retaining the existing API name and pricing; benchmark results are vendor-reported.
+- [Tadhg Lewis’s Sponsors account](https://tadhglewis.dev/github-sponsors-not-paid/) reports delayed payouts and an account left on manual review, distinguishing developers still unpaid at their last public update from those paid after contacting support.
+- [OpenAI’s Skydive launch](https://openai.com/index/meet-skydive/) describes faster voice and text desktop control on macOS, distinguishing response-time improvements from roughly fivefold task-speed gains and noting that application latency still matters.
+- [Jon’s Arm reference notice](https://arm.jonpalmisc.com/?date=20261214) says permission from Arm allows the community instruction-set reference to remain online after a takedown notice.
+- [HashiCorp’s status notice](https://status.hashicorp.com/) says HCP Terraform restoration will require customers to re-enable tenant operations, while separate notices describe restricted Vault and Infragraph functions.
+- [Ryan Tuchow’s Luminate survey report](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) describes declining stated comfort with AI-made entertainment among surveyed US Gen Alpha and Gen Z viewers, rather than measured viewing behavior.
+- [OSAI Defense’s TRACE Act campaign](https://osaidefense.org/campaigns/stop-the-trace-act/) argues against identification requirements for covered model downloads and uploads, stressing their reach to derivatives and small hosts; the bill remains a proposal.
+- [Ethan Marcotte’s No Home](https://ethanmarcotte.com/wrote/no-home/) describes the fatigue of unexpected software features and permission requests; he clarifies that the alarming microphone indicator was not actively recording.
+- [T0st’s 2021 GTA loading analysis](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/) traces a six-minute wait to repeated string scans and redundant duplicate checks, reducing it to under two minutes on his machine before Rockstar shipped a fix.
+- [Lighthouse Reports’ Hidden Exploits investigation](https://www.lighthousereports.com/investigation/hidden-exploits/) traces Kryptos Logic’s reported role supplying Predator exploits and includes the company’s response disputing responsibility for downstream surveillance.
+- [Oxide’s technical-review RFD](https://rfd.shared.oxide.computer/rfd/0801) treats review as shared responsibility and comprehension, warning that generated code and generated tests can embody the same misunderstanding.
+- [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0) commits its own API to semantic versioning and adds accessibility and automation features, while documenting that re-exported GPUI APIs can still change in minor upgrades.
+- [Keytremor’s motion-sensor experiment](https://github.com/ds-kimi/keytremor) distinguishes high recovery with known keystroke timing from much lower sensor-only recovery; results come from one typist and one MacBook, with cross-day performance unmeasured.
+- [Katie Wells and Eric Gardner’s nursing-pay audit](https://ainowinstitute.org/publications/research/same-gig-different-pay) found differing offers for 88 of 100 sampled shifts, but does not establish which internal variables caused them or whether they were personalized discrimination.
+- [MrLokans’s security account](https://mrlokans.work/posts/towards-a-more-secure-local-environment/) describes a stolen API key and subsequent limits on agent access to secrets; the suspected leak through a model router remains unproven.
+- [Grad](https://github.com/gradiated/grad) packages recipes and infrastructure for training task-specific models on production traces, with local or self-hosted operation; its authors acknowledge that data-cleaning and evaluation workflows remain incomplete.
+- [Peach’s simulator paper](https://peachsim.com/why) describes rebuilding mobile frameworks instead of booting a full OS, with screenshot, behavior and animation checks; Android Views and deeper compatibility in several apps remain unfinished.
+- [France’s Treasury incident statement](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) says an attacker exploited a recent critical Microsoft application flaw, prompting preventive service shutdowns during investigation.
+- [Abhijith M B’s WinUI commentary](https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/) contrasts Microsoft’s native-app promotion with web-based first-party applications, while noting the cross-platform development tradeoff.
+- [Herb Scribner’s Havana syndrome report](https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report) summarizes congressional allegations of research pressure and mistreatment, includes CIA and Democratic responses, and stresses that the investigation does not establish the syndrome’s cause.
+- [Holly Walker’s Cipher Brief opinion](https://www.thecipherbrief.com/inside-the-cia-havana-syndrome-was-put-to-rest-it-shouldnt-have-been) argues that uncertainty should not prevent care for affected officers or further investigation; her belief in hostile attacks remains an attributed interpretation.
+- [Simon Willison’s Astra experiments](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) combine generated images with executable animation code rather than native video generation, while showing persistent limits in game aesthetics and character motion.
+- [University of Miami researchers’ veteran study](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/) associates reported Agent Orange exposure with 30% higher adjusted odds of myelodysplastic syndromes; the observational findings do not establish causation.
+- [x2c](https://x2c-lang.dev/) is an experimental C superset that combines C interoperability with Lisp-style data and compile-time metaprogramming, retaining explicit low-level operations.
+- [movq’s Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html) uses Java 1.3.1 on a Pentium 133 to explore constrained programming, documenting puzzle runtimes, old development tools and the CPU cost of playing music while compiling.
+
+- [git-bolt 2.0](https://github.com/servil-software-factory/git-bolt/releases/tag/v2.0.0%2Bblake3-929b0f7553d6b4df867bf0203964b54a742fc7328d7d06317cd391e39277bab0) changes the default to recording BLAKE3 digests without rewriting commits, while retaining optional commit stamping.
+- [Unsloth’s DeepSeek deployment guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash) separates total GGUF storage from resident memory, explaining how Engram reads and expert caching move part of the model onto SSD.
+- Joshua Kurlantzick [argues](https://www.cfr.org/articles/prabowo-leads-indonesia-toward-the-abyss) that economic stress, political conflict and expanded military power threaten Indonesia’s democratic institutions.
+
+## Conversations on X
+
+- [Matti Palli](https://x.com/tritlo/status/2132643428529770527) says a shared ChatGPT–Codex allowance puts autonomous work in competition with daily chat; [David Cramer](https://x.com/zeeg/status/2132646200394604761) separately questions why providers permit many concurrent subscriptions. OpenAI’s [help page](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) confirms the shared allowance while excluding Instant text chats.
+- [Fernando Borretti](https://x.com/zetalyrae/status/2132663464049205528) argues that uneven capabilities complicate delegating work whose success is hard to measure, even when a model excels elsewhere.
+- [John Yang](https://x.com/jyangballin/status/2132661806099247329) highlights Claude’s announced evaluation builder, which tests code review against historical pull requests with known bugs.
